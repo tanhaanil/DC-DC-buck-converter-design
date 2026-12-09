@@ -26,7 +26,7 @@
 
 **Figure:voltage starts reducing from 3.70 after adjusting voltage range and voltage**
 
-![Figure 2](images/output-3.48V.jpeg)
+![Figure 2](https://github.com/tanhaanil/DC-DC-buck-converter-design/blob/main/output-3.48V.jpeg)
 
 **Figure:voltage is reduced to 3.48V at a certain time and it will keep falling until it reaches 0**
 
