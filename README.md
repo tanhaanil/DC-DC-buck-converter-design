@@ -22,7 +22,7 @@
 
 **Hardware Implementation:**
 
-![Figure 1](images/output-3.70V.jpeg)
+![Figure 1](https://github.com/tanhaanil/DC-DC-buck-converter-design/blob/main/output-3.70V.jpeg)
 
 **Figure:voltage starts reducing from 3.70 after adjusting voltage range and voltage**
 
