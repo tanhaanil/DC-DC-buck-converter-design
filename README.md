@@ -32,7 +32,7 @@
 
 **Flowchart:**
 
-![Flowchart](images/flowchart.png)
+![Flowchart](https://github.com/tanhaanil/DC-DC-buck-converter-design/blob/main/flowchart.png)
 
 Figure:Flowchart of buck converter implementation
 
