@@ -42,7 +42,7 @@ The implemented circuit is a PWM-controlled step-down converter built around a 5
 
 **Inductor turns calculation:**
 
-![Toroidal inductor](images/toroidal-inductor.png)
+![Toroidal inductor](https://github.com/tanhaanil/DC-DC-buck-converter-design/blob/main/toroidal-inductor.png)
 
 T16 Toroid Dimensions:
 
